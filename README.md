@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @ItsTh3Hunter
 - 👀 I’m interested in coding.
-- 🌱 I’m currently learning FrontEnd (CSS + JS + HTML)
+- 🌱 I’m currently learning BackEnd (Java)
 - 💞️ I’m looking to collaborate on learning how to code.
 - 📫 How to reach me: send me an email to coding.carvalho@gmail.com
 - 😄 Pronouns: He/Him (Ele/Dele)
