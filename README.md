@@ -1,6 +1,6 @@
-- 👋 Hi, I’m Luiz Carvalho - https://luizcarvalho.wuaze.com/
+- 👋 Hi, I’m Luiz Carvalho
 - 👀 I’m interested in coding.
-- 🌱 I’m currently learning BackEnd (Java)
+- 🌱 I’m currently learning BackEnd (Java)/ FrontEnd as a fullStack dev.
 - 💞️ I’m looking to collaborate on learning how to code.
 - 📫 How to reach me: send me an email to coding.carvalho@gmail.com
 - 😄 Pronouns: He/Him (Ele/Dele)
