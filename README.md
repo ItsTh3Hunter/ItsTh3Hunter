@@ -9,7 +9,6 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ItsTh3Hunter&color=00E676&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/ItsTh3Hunter?style=flat-square&color=00E676)
-![Hireable](https://img.shields.io/badge/Open_to-Work-00E676?style=flat-square)
 ![Pronouns](https://img.shields.io/badge/Pronouns-He%2FHim-121212?style=flat-square)
 
 > *“If it bleeds, we can kill it.” — Predator* 🛸  
