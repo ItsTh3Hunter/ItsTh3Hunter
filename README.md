@@ -84,15 +84,6 @@ $ cat sobre-mim.txt
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Luiz's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ItsTh3Hunter&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E676&icon_color=00E676&text_color=C9D1D9)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ItsTh3Hunter&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E676&text_color=C9D1D9)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ItsTh3Hunter&theme=dark&hide_border=true&background=0D1117&ring=00E676&fire=00E676&currStreakLabel=00E676)
-
-</div>
 
 ---
 
@@ -102,9 +93,7 @@ $ cat sobre-mim.txt
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Luiz_Henrique_Pereira_de_Carvalho-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luiz-henrique-pereira-de-carvalho-808387203/)
 [![Gmail](https://img.shields.io/badge/Gmail-coding.carvalho@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:coding.carvalho@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-ItsTh3Hunter-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ItsTh3Hunter)
 
-**Aberto a oportunidades em Cibersegurança e Desenvolvimento Java — júnior.**
 
 </div>
 
