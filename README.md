@@ -5,8 +5,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E676&center=true&vCenter=true&width=600&lines=Cyber+Security+%7C+Developer;Pentest+%7C+Kali+%7C+Wireshark;Java+%7C+C%23+%7C+Python;Aprendendo+na+pr%C3%A1tica%2C+todos+os+dias)](https://git.io/typing-svg)
 
-**IT Assistant @ Arcontemp · Fatec Rio Preto · São José do Rio Preto, SP 🇧🇷**
-
 ![Profile Views](https://komarev.com/ghpvc/?username=ItsTh3Hunter&color=00E676&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/ItsTh3Hunter?style=flat-square&color=00E676)
 ![Pronouns](https://img.shields.io/badge/Pronouns-He%2FHim-121212?style=flat-square)
@@ -25,9 +23,8 @@ $ whoami
 > luiz-henrique-pereira-de-carvalho
 
 $ cat sobre-mim.txt
-> Assistente de TI na Arcontemp desde 2021
-> Técnico em Informática — Etec Philadelpho Gouvêa Netto (2018–2020)
-> Informática para Negócios — Fatec Rio Preto (2025–2028)
+> Técnico em Informática (2018–2020)
+> Informática para Negócios (2025–2028)
 > Foco: Cibersegurança + Desenvolvimento, com Java como base
 > Aprendo fazendo: labs, desafios e projetos reais de faculdade
 ```
@@ -64,9 +61,9 @@ $ cat sobre-mim.txt
 
 | Projeto | O que é | Stack | Status |
 | :--- | :--- | :--- | :--- |
-| **[ERPronto](https://github.com/ItsTh3Hunter)** | Sistema ERP — trabalho de faculdade da Fatec Rio Preto | `Java` | 🟢 Em andamento |
+| **[ERPronto](https://github.com/ItsTh3Hunter)** | Sistema ERP — trabalho de faculdade | `Java` | 🟢 Em andamento |
 | **[Teleprompter](https://github.com/ItsTh3Hunter/Teleprompter)** | App desktop de teleprompter com efeito espelho, velocidade ajustável e suporte a clicker | `C# · WPF · .NET 10` | ✅ Finalizado — abr/2026 |
-| **[Tapioca da Rosi](https://github.com/ItsTh3Hunter/Tapioca_Rosi)** | Site responsivo — projeto final da Fatec, com Matheus Santana | `HTML · CSS · JavaScript` | ✅ Finalizado — dez/2025 |
+| **[Tapioca da Rosi](https://github.com/ItsTh3Hunter/Tapioca_Rosi)** | Site responsivo — projeto final da faculdade | `HTML · CSS · JavaScript` | ✅ Finalizado — dez/2025 |
 | **HackThisSite** | Desafios práticos de segurança | `Kali · Python · Wireshark` | 🟢 Em andamento |
 | **[Portfólio](https://github.com/ItsTh3Hunter/portfolio)** | Meu portfólio pessoal como desenvolvedor | `HTML · CSS · JS` | 🟢 Em andamento |
 
