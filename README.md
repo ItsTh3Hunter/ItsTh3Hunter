@@ -87,7 +87,7 @@ $ cat sobre-mim.txt
 
 ![Top Langs](https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=ItsTh3Hunter&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E676&text_color=C9D1D9)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ItsTh3Hunter&theme=dark&hide_border=true&background=0D1117&ring=00E676&fire=00E676&currStreakLabel=00E676)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ItsTh3Hunter&theme=dark&hide_border=true&background=0D1117&ring=00E676&fire=00E676&currStreakLabel=00E676&v=20261211)
 
 </div>
 
