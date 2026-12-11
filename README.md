@@ -63,7 +63,7 @@ $ cat sobre-mim.txt
 | :--- | :--- | :--- | :--- |
 | **[ERPronto](https://github.com/ItsTh3Hunter)** | Sistema ERP — trabalho de faculdade | `Java` | 🟢 Em andamento |
 | **[Teleprompter](https://github.com/ItsTh3Hunter/Teleprompter)** | App desktop de teleprompter com efeito espelho, velocidade ajustável e suporte a clicker | `C# · WPF · .NET 10` | ✅ Finalizado — abr/2026 |
-| **[Tapioca da Rosi](https://github.com/ItsTh3Hunter/Tapioca_Rosi)** | Site responsivo — projeto final da faculdade | `HTML · CSS · JavaScript` | ✅ Finalizado — dez/2025 |
+| **[Tapioca da Rosi](https://github.com/ItsTh3Hunter/Tapioca_Rosi)** | Site responsivo — projeto final do 1º semestre da faculdade | `HTML · CSS · JavaScript` | ✅ Finalizado — dez/2025 |
 | **HackThisSite** | Desafios práticos de segurança | `Kali · Python · Wireshark` | 🟢 Em andamento |
 | **[Portfólio](https://github.com/ItsTh3Hunter/portfolio)** | Meu portfólio pessoal como desenvolvedor | `HTML · CSS · JS` | 🟢 Em andamento |
 
