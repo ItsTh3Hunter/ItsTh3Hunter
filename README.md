@@ -3,7 +3,7 @@
 # 🎯 Luiz Carvalho
 ### `ItsTh3Hunter`
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E676&center=true&vCenter=true&width=600&lines=Cyber+Security+%7C+Developer;Pentest+%7C+Kali+%7C+Wireshark;Java+%7C+C%23+%7C+Python;Aprendendo+na+pr%C3%A1tica%2C+todos+os+dias)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E676&center=true&vCenter=true&width=600&lines=Cyber+Security+%7C+Developer;Pentest+%7C+Kali+%7C+Wireshark;Java+%7C+C%23;Aprendendo+na+pr%C3%A1tica%2C+todos+os+dias)](https://git.io/typing-svg)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ItsTh3Hunter&color=00E676&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/ItsTh3Hunter?style=flat-square&color=00E676)
@@ -31,7 +31,7 @@ $ cat sobre-mim.txt
 
 | 🛡️ **Security** | 💻 **Development** |
 | :--- | :--- |
-| Pentest · Kali Linux · Wireshark | Java · C# · Python · JavaScript |
+| Pentest · Kali Linux · Wireshark | Java · C# · JavaScript |
 | HackThisSite — desafios práticos | ERP, sites responsivos e apps desktop |
 | Redes · Google Cloud (segurança) | HTML · CSS · Git · .NET / WPF |
 
@@ -43,7 +43,6 @@ $ cat sobre-mim.txt
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -64,7 +63,7 @@ $ cat sobre-mim.txt
 | **[ERPronto](https://github.com/ItsTh3Hunter)** | Sistema ERP — trabalho de faculdade | `Java` | 🟢 Em andamento |
 | **[Teleprompter](https://github.com/ItsTh3Hunter/Teleprompter)** | App desktop de teleprompter com efeito espelho, velocidade ajustável e suporte a clicker | `C# · WPF · .NET 10` | ✅ Finalizado — abr/2026 |
 | **[Tapioca da Rosi](https://github.com/ItsTh3Hunter/Tapioca_Rosi)** | Site responsivo — projeto final do 1º semestre da faculdade | `HTML · CSS · JavaScript` | ✅ Finalizado — dez/2025 |
-| **HackThisSite** | Desafios práticos de segurança | `Kali · Python · Wireshark` | 🟢 Em andamento |
+| **HackThisSite** | Desafios práticos de segurança | `Kali · Wireshark` | 🟢 Em andamento |
 | **[Portfólio](https://github.com/ItsTh3Hunter/portfolio)** | Meu portfólio pessoal como desenvolvedor | `HTML · CSS · JS` | 🟢 Em andamento |
 
 > 💡 **ERPronto é trabalho de faculdade**, não experiência profissional — e eu faço questão de deixar isso claro.
