@@ -3,14 +3,14 @@
 # 🎯 Luiz Carvalho
 ### `ItsTh3Hunter`
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E676&center=true&vCenter=true&width=600&lines=Cyber+Security+%7C+Developer;Pentest+%7C+Kali+%7C+Wireshark;Java+%7C+C%23;Aprendendo+na+pr%C3%A1tica%2C+todos+os+dias)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E676&center=true&vCenter=true&width=600&lines=Cyber+Security+%7C+Developer;Pentest+%7C+Kali+%7C+Wireshark;Java+%7C+C%23;Learning+by+doing%2C+every+day)](https://git.io/typing-svg)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ItsTh3Hunter&color=00E676&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/ItsTh3Hunter?style=flat-square&color=00E676)
 ![Pronouns](https://img.shields.io/badge/Pronouns-He%2FHim-121212?style=flat-square)
 
 > *“If it bleeds, we can kill it.” — Predator* 🛸  
-> Aprendo segurança na prática — testando, quebrando, entendendo e construindo de novo.
+> I learn security by doing — testing, breaking, understanding and building again.
 
 </div>
 
@@ -22,18 +22,20 @@
 $ whoami
 > luiz-henrique-pereira-de-carvalho
 
-$ cat sobre-mim.txt
-> Técnico em Informática (2018–2020)
-> Informática para Negócios (2025–2028)
-> Foco: Cibersegurança + Desenvolvimento, com Java como base
-> Aprendo fazendo: labs, desafios e projetos reais de faculdade
+$ cat about-me.txt
+> Technical degree in Informatics (2018–2020)
+> Business Informatics (2025–2028)
+> Focus: Cybersecurity + Development, with Java as my base
+> Learning by doing: labs, challenges and real college projects
 ```
+
+**Problem solved:** bringing my security and development projects together in one place, so recruiters and collaborators can see what I build.
 
 | 🛡️ **Security** | 💻 **Development** |
 | :--- | :--- |
 | Pentest · Kali Linux · Wireshark | Java · C# · JavaScript |
-| HackThisSite — desafios práticos | ERP, sites responsivos e apps desktop |
-| Redes · Google Cloud (segurança) | HTML · CSS · Git · .NET / WPF |
+| HackThisSite — hands-on challenges | ERP, responsive websites and desktop apps |
+| Networking · Google Cloud (security) | HTML · CSS · Git · .NET / WPF |
 
 ---
 
@@ -56,26 +58,26 @@ $ cat sobre-mim.txt
 
 ---
 
-## 🚀 Projetos em destaque
+## 🚀 Featured projects
 
-| Projeto | O que é | Stack | Status |
+| Project | What it is | Stack | Status |
 | :--- | :--- | :--- | :--- |
-| **[ERPronto](https://github.com/ItsTh3Hunter)** | Sistema ERP — trabalho de faculdade | `Java` | 🟢 Em andamento |
-| **[Teleprompter](https://github.com/ItsTh3Hunter/Teleprompter)** | App desktop de teleprompter com efeito espelho, velocidade ajustável e suporte a clicker | `C# · WPF · .NET 10` | ✅ Finalizado — abr/2026 |
-| **[Tapioca da Rosi](https://github.com/ItsTh3Hunter/Tapioca_Rosi)** | Site responsivo — projeto final do 1º semestre da faculdade | `HTML · CSS · JavaScript` | ✅ Finalizado — dez/2025 |
-| **HackThisSite** | Desafios práticos de segurança | `Kali · Wireshark` | 🟢 Em andamento |
-| **[Portfólio](https://github.com/ItsTh3Hunter/portfolio)** | Meu portfólio pessoal como desenvolvedor | `HTML · CSS · JS` | 🟢 Em andamento |
+| **[ERPronto](https://github.com/ItsTh3Hunter)** | ERP system — college project | `Java` | 🟢 In progress |
+| **[Teleprompter](https://github.com/ItsTh3Hunter/Teleprompter)** | Desktop teleprompter app with mirror effect, adjustable speed and clicker support | `C# · WPF · .NET 10` | ✅ Done — Apr/2026 |
+| **[Tapioca da Rosi](https://github.com/ItsTh3Hunter/Tapioca_Rosi)** | Responsive website — final project of the 1st semester of college | `HTML · CSS · JavaScript` | ✅ Done — Dec/2025 |
+| **HackThisSite** | Hands-on security challenges | `Kali · Wireshark` | 🟢 In progress |
+| **[Portfolio](https://github.com/ItsTh3Hunter/portfolio)** | My personal developer portfolio | `HTML · CSS · JS` | 🟢 In progress |
 
-> 💡 **ERPronto é trabalho de faculdade**, não experiência profissional — e eu faço questão de deixar isso claro.
+> 💡 **ERPronto is a college project**, not professional experience — and I make a point of making that clear.
 
 ---
 
-## 🏆 Certificações
+## 🏆 Certifications
 
 - ☕ **Java Day 2026**
-- ☁️ **Google Cloud Computing Foundations** — Google Cloud, out/2024
-- 🔐 **Build a Secure Google Cloud Network** — Google Cloud, out/2024
-- ☁️ + 3 outras certificações Google Cloud — out/2024
+- ☁️ **Google Cloud Computing Foundations** — Google Cloud, Oct/2024
+- 🔐 **Build a Secure Google Cloud Network** — Google Cloud, Oct/2024
+- ☁️ + 3 other Google Cloud certifications — Oct/2024
 
 ---
 
@@ -92,7 +94,7 @@ $ cat sobre-mim.txt
 </div>
 
 ---
-## 📫 Conecte-se comigo
+## 📫 Connect with me
 
 <div align="center">
 
@@ -110,12 +112,12 @@ $ cat sobre-mim.txt
 ██╗  ██╗██╗   ██╗███╗   ██╗████████╗███████╗██████╗
 ██║  ██║██║   ██║████╗  ██║╚══██╔══╝██╔════╝██╔══██╗
 ███████║██║   ██║██╔██╗ ██║   ██║   █████╗  ██████╔╝
-██╔══██║██║   ██║██║╚██╗██║   ██║   ██╔══╝  ██╔══██╗
+██╔══██║██║   ██║██║╚██╗██║   ██║   ██╔══╝  ██╔══╝
 ██║  ██║╚██████╔╝██║ ╚████║   ██║   ███████╗██║  ██║
 ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝   ╚═╝   ╚══════╝╚═╝  ╚═╝
 ```
 
-😄 **Fun fact:** eu amo os filmes do Predador.  
-*Caçar bugs é quase a mesma coisa — só que sem o laser no ombro.*
+😄 **Fun fact:** I love the Predator movies.  
+*Hunting bugs is almost the same thing — just without the shoulder laser.*
 
 </div>
