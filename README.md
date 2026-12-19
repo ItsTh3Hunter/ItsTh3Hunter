@@ -108,14 +108,16 @@ $ cat about-me.txt
 
 <div align="center">
 
-```
+<div align="center">
+<pre>
 ██╗  ██╗██╗   ██╗███╗   ██╗████████╗███████╗██████╗
 ██║  ██║██║   ██║████╗  ██║╚══██╔══╝██╔════╝██╔══██╗
 ███████║██║   ██║██╔██╗ ██║   ██║   █████╗  ██████╔╝
 ██╔══██║██║   ██║██║╚██╗██║   ██║   ██╔══╝  ██╔══╝
 ██║  ██║╚██████╔╝██║ ╚████║   ██║   ███████╗██║  ██║
 ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝   ╚═╝   ╚══════╝╚═╝  ╚═╝
-```
+</pre>
+</div>
 
 😄 **Fun fact:** I love the Predator movies.  
 *Hunting bugs is almost the same thing — just without the shoulder laser.*
