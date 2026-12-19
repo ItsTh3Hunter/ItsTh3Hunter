@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎯 Luiz Carvalhoa
+# 🎯 Luiz Carvalho
 ### `ItsTh3Hunter`
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E676&center=true&vCenter=true&width=600&lines=Cyber+Security+%7C+Developer;Pentest+%7C+Kali+%7C+Wireshark;Java+%7C+C%23;Learning+by+doing%2C+every+day)](https://git.io/typing-svg)
